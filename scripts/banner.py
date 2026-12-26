@@ -28,8 +28,7 @@ logo = f"""
       ███    ███  ▀██████▀   ▀██████▀    ██████████   ███    ███ 
       ███    ███                                      ███    ███ 
       
-                 </> Author: Cyber-Dioxide    
-               </> Telegram : @cyberdioxide                                                                                                      
+                                                                                                   
 """
 c = colors
 try:
